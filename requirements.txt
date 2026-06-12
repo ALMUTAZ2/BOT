@@ -1,0 +1,7 @@
+Plain text
+flask
+requests
+pandas
+yfinance
+python-telegram-bot
+zoneinfo
